@@ -1,0 +1,7 @@
+{
+  "name": "Copy of SimHub Marketplace",
+  "description": "A comprehensive platform for managing and selling SIM cards and eSIMs. Features inventory tracking, data usage monitoring, and an AI-powered marketplace assistant.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
